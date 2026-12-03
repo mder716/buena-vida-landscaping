@@ -1,2 +1,0 @@
-# buena-vida-landscaping
-Landscaping
